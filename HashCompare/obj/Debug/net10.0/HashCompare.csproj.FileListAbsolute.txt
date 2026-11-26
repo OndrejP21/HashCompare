@@ -1,0 +1,14 @@
+C:\UHK\ZKZBS\HashCompare\HashCompare\bin\Debug\net10.0\HashCompare.exe
+C:\UHK\ZKZBS\HashCompare\HashCompare\bin\Debug\net10.0\HashCompare.deps.json
+C:\UHK\ZKZBS\HashCompare\HashCompare\bin\Debug\net10.0\HashCompare.runtimeconfig.json
+C:\UHK\ZKZBS\HashCompare\HashCompare\bin\Debug\net10.0\HashCompare.dll
+C:\UHK\ZKZBS\HashCompare\HashCompare\bin\Debug\net10.0\HashCompare.pdb
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\HashCompare.GeneratedMSBuildEditorConfig.editorconfig
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\HashCompare.AssemblyInfoInputs.cache
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\HashCompare.AssemblyInfo.cs
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\HashCompare.csproj.CoreCompileInputs.cache
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\HashCompare.dll
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\refint\HashCompare.dll
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\HashCompare.pdb
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\HashCompare.genruntimeconfig.cache
+C:\UHK\ZKZBS\HashCompare\HashCompare\obj\Debug\net10.0\ref\HashCompare.dll
